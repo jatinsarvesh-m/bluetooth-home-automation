@@ -112,3 +112,21 @@ pytest -q
 - Number of weeks: 4
 - Project name: Bluetooth-Based Home Automation System
 - Project scope: Software simulation of Bluetooth-style command communication and home appliance control.
+---
+
+## Application Screenshots
+
+### 1. Appliance Dashboard
+![Appliance Dashboard](screenshots/appliance%20dashboard.png)
+
+### 2. Communication Protocol
+![Communication Protocol](screenshots/communication_protocol.png)
+
+### 3. Communication Statistics
+![Communication Statistics](screenshots/communication_statistics.png)
+
+### 4. Error Handling
+![Error Handling](screenshots/error.png)
+
+### 5. Timeout Handling
+![Timeout Handling](screenshots/timeout.png)
