@@ -120,10 +120,10 @@ pytest -q
 ![Appliance Dashboard](screenshots/appliance%20dashboard.png)
 
 ### 2. Communication Protocol
-![Communication Protocol](screenshots/communication_protocol.png)
+![Communication Protocol](screenshots/communication-protocol.png)
 
 ### 3. Communication Statistics
-![Communication Statistics](screenshots/communication_statistics.png)
+![Communication Statistics](screenshots/communication-statistics.png)
 
 ### 4. Error Handling
 ![Error Handling](screenshots/error.png)
