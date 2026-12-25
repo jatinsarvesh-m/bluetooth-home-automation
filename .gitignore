@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.pyc
+home_automation.db
+.streamlit/secrets.toml
