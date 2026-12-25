@@ -107,8 +107,8 @@ pytest -q
 - Appliance power values are illustrative ratings, not measured consumption.
 
 ## Internship details
-- Internship ID: [INTERN ID]
-- Full name: [FULL NAME]
-- Number of weeks: [NUMBER OF WEEKS]
+- Internship ID: CIS1171
+- Full name: Jatin Sarvesh M
+- Number of weeks: 4
 - Project name: Bluetooth-Based Home Automation System
 - Project scope: Software simulation of Bluetooth-style command communication and home appliance control.
