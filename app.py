@@ -37,14 +37,14 @@ with st.sidebar:
     st.header("Connection")
     if controller.connected:
         st.success("Virtual Bluetooth device connected")
-        if st.button("Disconnect", use_container_width=True):
+        if st.button("Disconnect", width="stretch"):
             controller.disconnect()
             st.session_state.authenticated = False
             log_event("SYSTEM", "DISCONNECT", "SUCCESS", "Virtual link closed")
             st.rerun()
     else:
         st.warning("Disconnected")
-        if st.button("Connect to HOME_CTRL_01", use_container_width=True):
+        if st.button("Connect to HOME_CTRL_01", width="stretch"):
             controller.connect()
             log_event("SYSTEM", "CONNECT", "SUCCESS", "Virtual link established")
             st.rerun()
@@ -52,7 +52,7 @@ with st.sidebar:
     st.divider()
     st.subheader("Command authentication")
     pin = st.text_input("Enter controller PIN", type="password", max_chars=8)
-    if st.button("Authenticate", use_container_width=True):
+    if st.button("Authenticate", width="stretch"):
         if not controller.connected:
             st.session_state.authenticated = False
             st.error("Connect to the controller first.")
@@ -93,7 +93,7 @@ for col, (device_id, device) in zip(cols, devices.items()):
         if st.button(
             "Turn OFF" if device["on"] else "Turn ON",
             key=f"toggle_{device_id}",
-            use_container_width=True,
+            width="stretch",
         ):
             action = "OFF" if device["on"] else "ON"
             command_id = f'{st.session_state.next_command_id:04d}'
@@ -121,7 +121,7 @@ with left:
     preview_id = f'{st.session_state.next_command_id:04d}'
     preview_packet = build_command_packet(preview_id, device_choice, action_choice)
     st.code(preview_packet, language="text")
-    if st.button("Transmit packet", type="primary", use_container_width=True):
+    if st.button("Transmit packet", type="primary", width="stretch"):
         command_id = f'{st.session_state.next_command_id:04d}'
         st.session_state.next_command_id += 1
         packet = build_command_packet(command_id, device_choice, action_choice)
@@ -186,14 +186,14 @@ metric_cols[3].metric("Success rate", f'{stats["success_rate"]:.1f}%')
 st.subheader("Recent communication packets")
 communications = get_recent_communications(limit=15)
 if communications:
-    st.dataframe(communications, use_container_width=True, hide_index=True)
+    st.dataframe(communications, width="stretch", hide_index=True)
 else:
     st.info("No communication packets recorded yet.")
 
 st.subheader("Command and event history")
 events = get_recent_events(limit=20)
 if events:
-    st.dataframe(events, use_container_width=True, hide_index=True)
+    st.dataframe(events, width="stretch", hide_index=True)
 else:
     st.info("No events recorded yet.")
 
